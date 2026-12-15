@@ -1,0 +1,1 @@
+Four projects: Kerala Looms, Cafe Tech, Kadav Resort, QuickBite. Kerala Looms is the only case study. QuickBite is a static scrollable screenshot preview. Social profile links remain placeholders. Figma permissions and browser rendering should be verified before publishing.

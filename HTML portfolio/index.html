@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="High-end UX portfolio with immersive interactions and modern case studies.">
+  <title>PRAJIL BK | UX Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body data-page="home">
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <div class="container nav-inner">
+      <a class="logo page-link" href="index.html">PRAJIL<span> BK</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#tools" class="nav-link">Tools</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-glow page-link magnetic" href="case-study.html?project=kerala-looms">View Case Study</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section container">
+      <div class="hero-copy">
+        <p class="eyebrow reveal-up">Product Designer - Interaction Specialist</p>
+        <h1 class="hero-title">Crafting user-focused experiences.</h1>
+        <p class="hero-subtitle reveal-up">
+          I design elegant digital products where visuals, motion, and usability work as one seamless system.
+        </p>
+        <div class="hero-actions reveal-up">
+          <a href="#projects" class="btn btn-glow magnetic">Explore Projects</a>
+          <a href="https://www.figma.com/proto/R4ZbvFTCjOAKpfl6o0bkGN/Kerala-Looms?node-id=97-166&p=f&viewport=354%2C27%2C0.11&t=D56pxLnZzwJcHeet-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1"
+   target="_blank"
+   class="btn btn-ghost page-link magnetic">
+   Open Project Detail
+</a>
+      </div>
+      </div>
+      <div class="hero-orb">
+  <div class="glass-orb">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+    </section>
+
+    <section id="about" class="about section container">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-image-mask glass">
+          <img
+            src="images/prajil bk.png" alt="My Photo">
+            
+        </div>
+      </div>
+      <div class="about-content">
+        <h2 class="section-title reveal-up">Designing with strategy, crafting with precision.</h2>
+        <p class="reveal-up">
+          I blend UX research, interaction systems, and polished visual language to ship products users trust. Every
+          detail, from hierarchy to hover feedback, is tuned to feel effortless.
+        </p>
+        <p class="reveal-up">
+          My process bridges user goals and business outcomes through measurable, testable, and emotionally engaging
+          interfaces.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section container">
+  <div class="section-heading">
+    <h2 class="section-title reveal-up">Featured Projects</h2>
+    <p class="reveal-up">A curated selection of end-to-end product design stories.</p>
+  </div>
+
+  <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+</section>
+
+    <section id="tools" class="tools section container">
+      <div class="section-heading">
+        <h2 class="section-title reveal-up">Tools & Workflow</h2>
+      </div>
+      <div class="tools-grid">
+        <article class="tool-card glass magnetic"><h3>Figma</h3><p>UI/UX Systems</p></article>
+        <article class="tool-card glass magnetic"><h3>Adobe Xd</h3><p>UI/UX</p></article>
+        <article class="tool-card glass magnetic"><h3>Illustrator</h3><p>Vector Logos</p></article>
+        <article class="tool-card glass magnetic"><h3>Canva</h3><p>Graphics</p></article>
+        <article class="tool-card glass magnetic"><h3>Photoshop</h3><p>Graphics</p></article>
+        <article class="tool-card glass magnetic"><h3>After Effects</h3><p>Motion Graphics</p></article>
+        <article class="tool-card glass magnetic"><h3>Premier Pro</h3><p>Video Editing</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>PRAJIL BK</h3>
+        <p>Building premium digital experiences with deep product thinking and expressive interaction design.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>prajilbakkot019@gmail.com</p>
+        <p>+91 9061624863</p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <div class="socials">
+          <a href="#" aria-label="Dribbble" class="magnetic">Dribbble</a>
+          <a href="#" aria-label="Behance" class="magnetic">Behance</a>
+          <a href="#" aria-label="LinkedIn" class="magnetic">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
