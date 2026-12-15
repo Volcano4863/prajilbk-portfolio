@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dynamic project details layout with metrics, process, and visual snapshots.">
+  <title>Project Details | PRAJIL BK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="project-details">
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <div class="container nav-inner">
+      <a class="logo page-link" href="index.html">PRAJIL<span> BK</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#projects" class="nav-link page-link">Projects</a></li>
+          <li><a href="case-study.html" class="nav-link page-link">Case Study</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-glow page-link magnetic" href="index.html#contact">Book Intro Call</a>
+    </div>
+  </header>
+
+  <main class="details-main">
+    <section class="section container details-hero">
+      <div class="details-heading">
+        <p class="eyebrow reveal-up">Project Details</p>
+        <h1 id="detail-title" class="section-title reveal-up">Execution Blueprint</h1>
+        <p id="detail-summary" class="reveal-up">Detailed breakdown of process, decisions, and measurable outcomes.</p>
+      </div>
+      <div class="details-cover glass reveal-up">
+        <img id="detail-cover" src="" alt="Project detail cover" loading="eager" decoding="async">
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="metrics-grid" id="metrics-grid"></div>
+    </section>
+
+    <section class="section container">
+      <article class="case-block glass reveal-up">
+        <h2>Execution Timeline</h2>
+        <div id="timeline" class="timeline"></div>
+      </article>
+    </section>
+
+    <section class="section container">
+      <article class="case-block glass reveal-up">
+        <h2>Design System Decisions</h2>
+        <div id="design-decisions" class="decision-grid"></div>
+      </article>
+    </section>
+
+    <section class="section container">
+      <article class="case-block glass reveal-up">
+        <h2>UI Snapshot Gallery</h2>
+        <div id="detail-gallery" class="detail-gallery"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>More Case Stories</h3>
+        <p>Explore additional product journeys crafted with research-led interaction design.</p>
+      </div>
+      <div>
+        <a class="btn btn-ghost page-link magnetic" href="index.html#projects">Back to Projects</a>
+      </div>
+      <div class="socials">
+        <a href="#" class="magnetic">Behance</a>
+        <a href="#" class="magnetic">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
